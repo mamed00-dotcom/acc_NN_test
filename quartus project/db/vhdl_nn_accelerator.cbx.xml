@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="vhdl_nn_accelerator">
+		<CBX_INST_ENTRY INSTANCE_NAME="|nn_top|dense_engine:U0|bram_dp:W_mem|altsyncram:ram_rtl_0" CBX_FILE_NAME="altsyncram_e3n1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|nn_top|dense_engine:U0|bram_dp:X_mem|altsyncram:ram_rtl_0" CBX_FILE_NAME="altsyncram_40n1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|nn_top|dense_engine:U0|bram_dp:Y_mem|altsyncram:ram_rtl_0" CBX_FILE_NAME="altsyncram_40n1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

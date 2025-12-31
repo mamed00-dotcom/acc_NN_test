@@ -1,0 +1,23 @@
+# Quartus generated
+db/
+incremental_db/
+output_files/
+hc_output/
+*.qws
+
+# ModelSim generated
+work/
+simulation/modelsim/
+*/simulation/modelsim/
+vsim.wlf
+*.wlf
+transcript
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+
+# Windows junk
+Thumbs.db
+Desktop.ini

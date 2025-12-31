@@ -1,0 +1,10 @@
+
+State Machine - |nn_top|dense_engine:U0|st
+Name st.S_DONE st.S_NEXT st.S_POST st.S_FLUSH st.S_ACCUM st.S_PREP st.S_IDLE 
+st.S_IDLE 0 0 0 0 0 0 0 
+st.S_PREP 0 0 0 0 0 1 1 
+st.S_ACCUM 0 0 0 0 1 0 1 
+st.S_FLUSH 0 0 0 1 0 0 1 
+st.S_POST 0 0 1 0 0 0 1 
+st.S_NEXT 0 1 0 0 0 0 1 
+st.S_DONE 1 0 0 0 0 0 1 
